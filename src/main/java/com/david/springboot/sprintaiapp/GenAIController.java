@@ -48,7 +48,6 @@ public class GenAIController {
                 .toList();
         return imageUrls;
     }
-
     @GetMapping("Recipe-creator")
     public String recipeCreator(@RequestParam String ingredients,
                                       @RequestParam (defaultValue = "any")String cuisine,
